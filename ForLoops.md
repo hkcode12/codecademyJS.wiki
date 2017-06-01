@@ -20,5 +20,10 @@ for (var i = 5; i < 51; i+= 5) {
 	console.log(i);
 }
 
-https://www.codecademy.com/courses/javascript-beginner-en-NhsaT/1/1?curriculum_id=506324b3a7dffd00020bf661
-next course...
+
+Last practice for loop
+// Write your very own for loop!
+
+for (var i = 100; i > 0; i-=5) {
+    console.log(i);
+}
