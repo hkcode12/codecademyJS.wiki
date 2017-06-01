@@ -27,3 +27,8 @@ Last practice for loop
 for (var i = 100; i > 0; i-=5) {
     console.log(i);
 }
+
+
+
+Meet arrays
+https://www.codecademy.com/en/courses/javascript-beginner-en-NhsaT/2/1?curriculum_id=506324b3a7dffd00020bf661
