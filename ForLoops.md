@@ -29,6 +29,7 @@ for (var i = 100; i > 0; i-=5) {
 }
 
 
-
-Meet arrays
-https://www.codecademy.com/en/courses/javascript-beginner-en-NhsaT/2/1?curriculum_id=506324b3a7dffd00020bf661
+Array positions
+// Practice array!
+var junkData = ["Eddie Murphy", 49, "peanuts", 31];
+console.log(junkData[3]);
