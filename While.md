@@ -79,13 +79,14 @@ getToDaChoppa();
 
 Remember your loop syntax!
 
-For example:
+### For example:
 
 for (var i = 1; i < 11; i++) {
     // Prints numbers 1 - 10
     console.log(i);
 }
-While example:
+
+### While example:
 
 var condition = true;
 while(condition) {
@@ -93,7 +94,8 @@ while(condition) {
     // Avoid infinite loops!
     condition = false;
 }
-Do/while example:
+
+### Do/while example:
 
 // Can be false from the start, since
 // do/while runs at least one time
