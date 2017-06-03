@@ -103,3 +103,29 @@ var condition = false;
 do {
     console.log("I'm printed once!");
 } while(condition);
+
+
+## Final
+
+// Write your code below!
+
+for (var i = 1; i < 10; i++) {
+    console.log(i);
+}
+
+
+var count = 1;
+var def = function() {
+    while(count < 10) {
+    console.log("This is while test");
+    count++;
+    }
+}
+def();
+
+
+
+var falseparta = false;
+do {
+    console.log("This is " + falseparta);
+} while(falseparta);
