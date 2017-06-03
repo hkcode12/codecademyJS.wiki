@@ -9,6 +9,12 @@ while(bool){
 
 
 
+while(condition){
+    // Do something!
+}
+
+
+
 //Remember to set your condition outside the loop!
 
 var count = 0;
