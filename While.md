@@ -27,3 +27,17 @@ var loop = function(){
 };
 
 loop();
+
+
+
+//Remember to make your condition true outside the loop!
+var a = 1
+var soloLoop = function(){
+  //Your code goes here!
+  while(a > 0) {
+      console.log("Looped once!");
+      a-=1;
+  }
+};
+
+soloLoop();
