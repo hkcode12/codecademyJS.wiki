@@ -60,3 +60,15 @@ var def = function() {
     }
 };
 def();
+
+
+## do/while
+var getToDaChoppa = function(){
+  // Write your do/while loop here!
+  do {
+      var i = false;
+      console.log("once" + i);
+  } while(i);
+};
+
+getToDaChoppa();
