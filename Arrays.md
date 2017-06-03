@@ -17,8 +17,9 @@ for (var i = 0; i < 5; i++) {
 }
 ```
 
-## arrays of arrays
+## arrays of arrays, jagged array
 
 ```
 var newArray = [[1,2,3], [true, false, "whatever"], ["abc", "def", "ghi"]];
+var jagged = [[1,2], [3]];
 ```
