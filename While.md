@@ -41,3 +41,22 @@ var soloLoop = function(){
 };
 
 soloLoop();
+
+
+
+var abc = function() {
+    for (var i = 1; i < 10; i++) {
+        console.log("for loop test!");
+    }
+}
+abc();    
+
+
+var i = 1;
+var def = function() {
+    while(i < 10) {
+        console.log("while loop test!");
+        i++;
+    }
+};
+def();
