@@ -33,3 +33,13 @@ Array positions
 // Practice array!
 var junkData = ["Eddie Murphy", 49, "peanuts", 31];
 console.log(junkData[3]);
+
+
+Loops and arrays
+// Click on "Stuck? Get a hint!" if you get stuck!
+
+var names = ["Name", "Hans", "Jade", "Kay", "YOLO"];
+
+for (var i = 0; i < names.length; i++) {
+    console.log("I know someone called" + " " + names[i]);
+}
