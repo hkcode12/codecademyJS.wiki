@@ -16,3 +16,9 @@ for (var i = 0; i < 5; i++) {
     console.log(languages[i]);
 }
 ```
+
+## arrays of arrays
+
+```
+var newArray = [[1,2,3], [true, false, "whatever"], ["abc", "def", "ghi"]];
+```
