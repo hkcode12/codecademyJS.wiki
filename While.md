@@ -72,3 +72,32 @@ var getToDaChoppa = function(){
 };
 
 getToDaChoppa();
+
+
+
+## for, while, do/while loop syntax
+
+Remember your loop syntax!
+
+For example:
+
+for (var i = 1; i < 11; i++) {
+    // Prints numbers 1 - 10
+    console.log(i);
+}
+While example:
+
+var condition = true;
+while(condition) {
+    console.log("Hello!");
+    // Avoid infinite loops!
+    condition = false;
+}
+Do/while example:
+
+// Can be false from the start, since
+// do/while runs at least one time
+var condition = false;
+do {
+    console.log("I'm printed once!");
+} while(condition);
