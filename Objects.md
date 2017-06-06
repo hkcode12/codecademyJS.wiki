@@ -51,3 +51,87 @@ var object3 = new Object();
 object3["name"] = "hans";
 object3["age"] = 26;
 ```
+
+## ??
+
+Example
+
+```
+var friends = {};
+friends.bill = {
+  firstName: "Bill",
+  lastName: "Gates",
+  number: "(206) 555-5555",
+  address: ['One Microsoft Way','Redmond','WA','98052']
+};
+friends.steve = {
+  firstName: "Steve",
+  lastName: "Jobs",
+  number: "(408) 555-5555",
+  address: ['1 Infinite Loop','Cupertino','CA','95014']
+};
+
+var list = function(obj) {
+  for(var prop in obj) {
+    console.log(prop);
+  }
+};
+
+var search = function(name) {
+  for(var prop in friends) {
+    if(friends[prop].firstName === name) {
+      console.log(friends[prop]);
+      return friends[prop];
+    }
+  }
+};
+
+list(friends);
+search("Steve");
+```
+
+1st try
+```
+var friends = {
+    bill: {
+        firstName: "Bill",
+        lastName: "Gates",
+        number: "(123) 456-7890",
+        address: ['One Microsoft Way','Redmond','WA','98052']
+        },
+    steve: {
+        firstName: "Steve",
+        lastName: "Jobs",
+        number: "(098) 765-4321",
+        address: ['One Apple Way','Valley','SV','719183']
+        }
+};
+
+// var list = function(
+//     for (var key in friends) {
+//         console.log(key);
+//     }
+// );
+// *Missed try*
+
+var list = function(obj) {
+    for (var friend in friends) {
+      console.log(friend);  
+    }
+};
+
+var search = function(name) {
+    for (var prop in friends) {
+        if(friends[prop].firstName === name) {
+            console.log(friends[prop]);
+            return friends[prop];
+        } else {
+            console.log("There's no contact.");
+        }
+    }
+};
+
+
+// list();
+// search("Steve");        
+```
