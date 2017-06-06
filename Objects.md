@@ -137,3 +137,48 @@ var search = function(name) {
 // list();
 // search("Steve");        
 ```
+
+
+https://www.codecademy.com/courses/spencer-sandbox/0/4?curriculum_id=506324b3a7dffd00020bf661
+1st & 2nd try
+
+```
+// var movies = {
+//     "Toy Story 2": "Great story. Mena prospector.",
+//     "Finding Nemo": "Cool animation, and funny turtles.",
+//     "The Lion King": "Great songs."
+// };
+
+// var getReview = function (movie) {
+//     for (var movie in movies) {
+//         console.log(movies[]
+    
+//     return movies[]
+// };
+var movies = {};
+
+movies.movie1 = {
+    title: "Toy Story 2",
+    review: "Great story. Mena prospector."
+};
+movies.movie2 = {
+    title: "Finding Nemo",
+    review: "Cool animation, and funny turtles."
+};
+movies.movie3 = {
+    title: "The Lion King",
+    review: "Great songs."
+};
+
+var getReview = function (movie) {
+    for (var prop in movies) {
+        if (movies[prop].title === movie) {
+            console.log(movies[prop].review)
+        } else {
+            console.log("I don't know!")
+        }
+    }
+};
+
+getReview("The Lion King");
+```
