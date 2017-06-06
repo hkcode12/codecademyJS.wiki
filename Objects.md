@@ -89,6 +89,8 @@ var search = function(name) {
 list(friends);
 search("Steve");
 ```
+https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Global_Objects/Object/keys
+
 
 1st try
 ```
