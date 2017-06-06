@@ -19,3 +19,18 @@ var me = {
 
 ### Accessing Properties
 
+```
+// Take a look at our next example object, a dog
+var dog = {
+  species: "greyhound",
+  weight: 60,
+  age: 4
+};
+
+var species = dog["species"];
+// fill in the code to save the weight and age using bracket notation
+var weight = dog.weight;
+var age = dog["age"];
+```
+
+// objectName.key Accessing 말고 add 관련해서 방식이 비슷하다는 느낌..? 확인필요
