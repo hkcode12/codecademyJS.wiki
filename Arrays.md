@@ -54,4 +54,38 @@ var myArray = [number, boolean, string, object];
 console.log(myArray);
 ```
 
+## multidimensional arrays
 
+```
+var object = {
+    ob1: "two",
+    ob2: "three"
+};
+
+var newArray = [[1,2,3], [object]];
+
+console.log(newArray);
+```
+
+## Editing an existing object
+
+```
+var myArrays = [myThings, "arrays", 1];
+var myThings = {};
+
+myThings.trying = "Coding";
+myThings["whenhard"] = "Rest";
+
+// console.log(myThings);
+
+var myObject = {
+  name: 'Eduardo',
+  type: 'Most excellent',
+  // Add your code here!
+  interests: myArrays
+};
+
+console.log(myObject);
+```
+
+arrays 안에 object 가 못들어가나?
