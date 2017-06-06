@@ -89,3 +89,20 @@ console.log(myObject);
 ```
 
 arrays 안에 object 가 못들어가나?
+
+## creating object
+
+```
+var myOwnObject = {
+    test1: 1,
+    test2: 2,
+    test3: "comma!"
+};
+
+myOwnObject.name = "name";
+myOwnObject["sound"] = "Hooray~";
+myOwnObject.arrays = ["you", "raise", "me", "up"];
+
+console.log(myOwnObject);
+```
+object 안에 arrays 는 들어갈 수 있음 (key: value)
