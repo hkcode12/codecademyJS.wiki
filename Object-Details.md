@@ -16,3 +16,6 @@ var me = {
     country: "South Korea"
 };
 ```
+
+### Accessing Properties
+
