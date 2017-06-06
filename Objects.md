@@ -9,3 +9,12 @@ var myObject = {
     key: value
 };
 ```
+
+## Creating new object
+
+```
+var me = new Object();
+
+me["name"] = "hans";
+me.age = 26;
+```
