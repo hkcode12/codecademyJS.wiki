@@ -31,6 +31,8 @@ me["name"] = "hans";
 me.age = 26;
 ```
 
+### literal notation
+
 ```
 var object1 = {
     name: "hans",
@@ -40,7 +42,11 @@ var object1 = {
 var object2 = {};
 object2.name = "hans";
 object2.age = 26;
+```
 
+### Object constructor
+
+```
 var object3 = new Object();
 object3["name"] = "hans";
 object3["age"] = 26;
