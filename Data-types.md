@@ -1,0 +1,1 @@
+We have discussed four data types: numbers, strings, booleans and arrays.
