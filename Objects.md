@@ -45,6 +45,7 @@ object2.age = 26;
 ```
 
 ### Object constructor
+// -> var object = new Object(); 필수인지?
 
 ```
 var object3 = new Object();
