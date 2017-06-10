@@ -1,3 +1,9 @@
+```
+1. Syntax
+
+2. Practice
+```
+
 ## What i want to learn
 
 ## What i don't know yet
