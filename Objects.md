@@ -182,3 +182,5 @@ var getReview = function (movie) {
 
 getReview("The Lion King");
 ```
+
+### properties ?
